@@ -1,0 +1,4 @@
+document.addEventListener("DOMContentLoaded", () => {
+  const heading = document.getElementById("welcome");
+  heading.textContent = "Welcome to my Portfolio!";
+});
