@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html>
+    <h1> 
     <head>
+	
         <title> Sean Patrick C. Disonglo - Portfolio </title>
+	<link rel = "stylesheet" href="style.css">
     </head>
 
 
     <body>
-    
+    <script src="script.js"></script>
     <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
@@ -20,23 +23,25 @@
     <!--Home-->
 
     <section id="home">
-        <h1> Sean Patrick C. Disonglo </h1>
-        <h2> Computer Science Student</h2>
-
-        <p>
-            Hello! blah blah blah
-        </p>
-
-        <img src= "https://i.etsystatic.com/28011979/r/il/9f6b08/3450307984/il_1080xN.3450307984_70uf.jpg"
+        <h1 = "welcome"> Sean Patrick C. Disonglo </h1>
+        
+	<div class="wrapper">
+          <img src= "https://i.etsystatic.com/28011979/r/il/9f6b08/3450307984/il_1080xN.3450307984_70uf.jpg"
             alt="Profile picture of Sean Patrick C. Disonglo"
             height="200">
+          <div class="text">
+            <h2>Computer Science Student</h2>
+            <p>Hello! blah blah blah</p>
+          </div>
+        </div>
+        
     </section>
     
     <!-- About me-->
 
     <section id="about">
         <h2>About Me</h2>
- 
+ 	<button type="button" onclick="alert('Button clicked!')">Click Me</button>
         <p>
             I am currently pursuing a degree in Computer Science.
             I enjoy learning new technologies and developing
@@ -176,5 +181,6 @@
     <footer>
         <p>&copy; 2026 Sean Patrick C. Disonglo. All rights reserved </p>
     </footer>
+    <script src="script.js"></script>
     </body>
 </html>
